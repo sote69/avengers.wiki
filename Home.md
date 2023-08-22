@@ -1,3 +1,3 @@
 # Welcome to the avengers wiki!
 
-Hola mundo
+[Instalaciones](https://github.com/sote69/avengers/wiki/Instalaciones)
